@@ -1,0 +1,1 @@
+var json_KantorDesa_19 = {"type":"FeatureCollection","name":"KantorDesa_19","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"145","Nama":"Kantor Kepala Desa Jatisaba","Kpala Desa":"Bu Endah","Desa":"Jatisaba"},"geometry":{"type":"Point","coordinates":[109.38586034321429,-7.397647756370827]}}]}
